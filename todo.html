@@ -5,25 +5,124 @@
 <title>To Do — Study Center</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{color-scheme:dark;--bg:#0b1020;--panel:rgba(20,28,49,.82);--line:rgba(163,181,221,.12);--muted:#8e9bb7;--text:#edf2ff;--accent:#8b7cff;--teal:#55d6be}
+:root{color-scheme:dark;--bg:#0b1020;--panel:rgba(20,28,49,.82);--panel2:#151e34;--line:rgba(163,181,221,.12);--muted:#8e9bb7;--text:#edf2ff;--accent:#8b7cff;--teal:#55d6be;--orange:#ffbd78}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 80% -10%,rgba(105,91,230,.19),transparent 35%),radial-gradient(ellipse at 0% 55%,rgba(54,181,170,.08),transparent 32%),var(--bg);font-family:'DM Sans',sans-serif}
 a{color:inherit;text-decoration:none}.app{display:flex;min-height:100vh}.sidebar{width:248px;flex:0 0 248px;padding:30px 18px;border-right:1px solid var(--line);background:rgba(10,15,30,.72);display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
 .brand{display:flex;align-items:center;gap:12px;padding:0 12px 42px}.brand-mark{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#9b8cff,#5d65dc);font-weight:800;font-size:18px}.brand-name{font:800 16px 'Manrope';letter-spacing:-.4px}.brand-sub{color:var(--muted);font-size:10px;letter-spacing:1.7px;margin-top:2px}
 .nav-label{color:#687591;font-size:10px;font-weight:700;letter-spacing:1.8px;padding:0 13px 13px}.nav{display:grid;gap:7px}.nav a{display:flex;align-items:center;gap:13px;padding:12px 14px;border-radius:12px;color:#9ba8c3;font-size:13px;font-weight:600}.nav a:hover,.nav a.active{color:white;background:linear-gradient(100deg,rgba(139,124,255,.2),rgba(139,124,255,.06))}.nav a.active{box-shadow:inset 2px 0 var(--accent)}.nav-icon{width:19px;text-align:center;font-size:16px}
 .sidebar-bottom{margin-top:auto;padding:17px 14px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}.sidebar-bottom strong{display:block;font:700 12px 'Manrope';margin-bottom:5px}.sidebar-bottom span{color:var(--muted);font-size:11px;line-height:1.6}
-.main{width:min(1240px,100%);margin:0 auto;padding:30px 42px 70px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:38px}.breadcrumb{color:var(--muted);font-size:12px}.breadcrumb b{color:#dce4fa;font-weight:600}.date-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:30px;padding:9px 14px;color:#b4bfd5;font-size:11px}
-.hero{position:relative;overflow:hidden;border:1px solid rgba(166,154,255,.2);border-radius:25px;padding:37px 40px;min-height:210px;margin-bottom:25px;background:linear-gradient(112deg,rgba(91,81,177,.32),rgba(24,36,65,.88) 57%,rgba(29,87,91,.26))}
-.eyebrow{color:#b9b0ff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase}h1{font:800 clamp(27px,4vw,39px)/1.18 'Manrope';letter-spacing:-1.5px;margin:13px 0 10px}.hero p{color:#b3bfd8;font-size:13px;line-height:1.7;margin:0;max-width:520px}
-.content-card{border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:25px;min-height:150px;box-shadow:0 12px 35px rgba(0,0,0,.08)}.empty-state{display:flex;align-items:center;gap:15px;color:var(--muted);font-size:12px;line-height:1.7}.empty-icon{width:44px;height:44px;flex:0 0 44px;border-radius:14px;display:grid;place-items:center;background:rgba(85,214,190,.09);color:var(--teal);font-size:18px}.back{display:inline-flex;margin-top:24px;color:#b9b0ff;font-size:12px;font-weight:600}.back:hover{color:white}
-@media(max-width:650px){.app{display:block}.sidebar{position:sticky;z-index:10;top:0;width:100%;height:auto;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}.brand{padding:0 4px 12px}.nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:5px;overflow-x:auto}.nav a{white-space:nowrap;padding:9px 11px;font-size:11px;gap:7px}.nav-icon{font-size:13px;width:auto}.main{padding:22px 16px 45px}.hero{padding:28px 23px}.date-pill{display:none}}
-</style></head>
-<body><div class="app"><aside class="sidebar">
+.main{width:min(1320px,100%);margin:0 auto;padding:30px 42px 70px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:30px}.breadcrumb{color:var(--muted);font-size:12px}.breadcrumb b{color:#dce4fa;font-weight:600}.date-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:30px;padding:9px 14px;color:#b4bfd5;font-size:11px}
+.hero{position:relative;overflow:hidden;border:1px solid rgba(166,154,255,.2);border-radius:25px;padding:31px 36px;min-height:175px;margin-bottom:22px;background:linear-gradient(112deg,rgba(91,81,177,.32),rgba(24,36,65,.88) 57%,rgba(29,87,91,.26))}
+.eyebrow{color:#b9b0ff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase}h1{font:800 clamp(27px,4vw,36px)/1.18 'Manrope';letter-spacing:-1.2px;margin:10px 0 8px}.hero p{color:#b3bfd8;font-size:13px;line-height:1.7;margin:0;max-width:580px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-bottom:20px}.stat{border:1px solid var(--line);background:rgba(20,28,49,.72);border-radius:16px;padding:15px 18px}.stat-label{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1.2px}.stat-value{font:800 24px 'Manrope';margin-top:6px}.stat-sub{color:#71809e;font-size:10px;margin-top:2px}
+.calendar-card,.day-panel{border:1px solid var(--line);border-radius:20px;background:var(--panel);box-shadow:0 12px 35px rgba(0,0,0,.08)}.calendar-card{padding:22px;margin-bottom:18px}.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:19px}.calendar-title{font:700 17px 'Manrope';letter-spacing:-.3px}.week-range{font-size:11px;color:var(--muted);margin-top:4px}.week-actions{display:flex;align-items:center;gap:8px}.btn{border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.045);color:#dce4fa;padding:9px 12px;font:600 11px 'DM Sans';cursor:pointer;transition:.2s}.btn:hover{border-color:rgba(139,124,255,.5);background:rgba(139,124,255,.12)}.btn.primary{background:linear-gradient(135deg,#8878f4,#665bd1);border:0;color:white;padding:10px 15px}.btn.primary:hover{filter:brightness(1.1)}
+.week-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}.day{min-height:112px;text-align:left;border:1px solid var(--line);border-radius:14px;padding:12px 10px;background:rgba(255,255,255,.018);color:var(--text);cursor:pointer;transition:.18s;position:relative}.day:hover{background:rgba(139,124,255,.08);border-color:rgba(139,124,255,.35)}.day.selected{border-color:var(--accent);background:rgba(139,124,255,.13);box-shadow:inset 0 0 0 1px rgba(139,124,255,.18)}.day.today .day-number{color:var(--teal)}.day-name{font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px}.day-number{font:700 21px 'Manrope';margin:7px 0}.day-count{font-size:9px;color:#9ba8c3}.day-dots{display:flex;gap:3px;margin-top:8px}.dot{width:5px;height:5px;border-radius:50%;background:var(--accent)}.dot.done{background:var(--teal)}.dot.high{background:var(--orange)}
+.day-panel{padding:22px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:17px}.panel-title{font:700 17px 'Manrope'}.panel-sub{font-size:11px;color:var(--muted);margin-top:4px}.task-list{display:grid;gap:9px}.task{display:flex;align-items:flex-start;gap:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.018)}.task.completed{opacity:.58}.task-check{appearance:none;width:18px;height:18px;flex:0 0 18px;border:1.5px solid #687591;border-radius:6px;margin:2px 0 0;cursor:pointer;position:relative}.task-check:checked{background:var(--teal);border-color:var(--teal)}.task-check:checked:after{content:'✓';position:absolute;color:#0b1020;font-size:13px;font-weight:800;left:3px;top:-1px}.task-main{flex:1;min-width:0}.task-title{font-size:13px;font-weight:700;overflow-wrap:anywhere}.completed .task-title{text-decoration:line-through;color:#9ba8c3}.task-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px;align-items:center}.chip{font-size:9px;padding:4px 7px;border-radius:20px;background:rgba(255,255,255,.06);color:#aebbd4}.priority{font-weight:700}.priority.low{color:#8fa4c8}.priority.medium{color:#73cbbb}.priority.high{color:#ffbd78}.priority.urgent{color:#ff858e}.task-time{font-size:10px;color:var(--muted)}.task-notes{font-size:11px;color:var(--muted);margin-top:7px;line-height:1.5;white-space:pre-wrap}.delete-task{border:0;background:transparent;color:#74819c;cursor:pointer;font-size:17px;padding:0 3px}.delete-task:hover{color:#ff858e}.empty{border:1px dashed rgba(163,181,221,.2);border-radius:14px;padding:28px 15px;text-align:center;color:var(--muted);font-size:12px;line-height:1.7}.empty strong{display:block;color:#dce4fa;font-size:13px;margin-bottom:4px}
+.modal-backdrop{position:fixed;inset:0;z-index:30;background:rgba(3,6,15,.76);backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{width:min(540px,100%);max-height:90vh;overflow:auto;border:1px solid rgba(163,181,221,.2);border-radius:22px;background:#121a2e;padding:24px;box-shadow:0 25px 90px rgba(0,0,0,.45)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modal-head h2{font:700 19px 'Manrope';margin:0}.close{border:0;background:transparent;color:var(--muted);font-size:23px;cursor:pointer}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:10px;color:#aebbd4;font-weight:700;letter-spacing:.5px}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:#0d1425;color:var(--text);padding:11px 12px;font:12px 'DM Sans';outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}.field textarea{resize:vertical;min-height:76px}.form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:19px}.back{display:inline-flex;margin-top:24px;color:#b9b0ff;font-size:12px;font-weight:600}.back:hover{color:white}
+@media(max-width:950px){.main{padding:26px 25px 55px}.week-grid{gap:6px}.day{padding:10px 7px}.day-count{font-size:8px}}
+@media(max-width:700px){.app{display:block}.sidebar{position:sticky;z-index:10;top:0;width:100%;height:auto;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}.brand{padding:0 4px 12px}.nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:5px;overflow-x:auto}.nav a{white-space:nowrap;padding:9px 11px;font-size:11px;gap:7px}.nav-icon{font-size:13px;width:auto}.main{padding:22px 14px 45px}.hero{padding:26px 22px}.date-pill{display:none}.calendar-card,.day-panel{padding:15px}.week-grid{grid-template-columns:repeat(7,minmax(68px,1fr));overflow-x:auto;padding-bottom:5px}.day{min-height:105px}.stats{gap:8px}.stat{padding:12px}.stat-value{font-size:20px}.calendar-head{align-items:flex-start}.calendar-title{font-size:15px}.btn{padding:8px 9px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
 <a class="brand" href="index.html"><div class="brand-mark">S</div><div><div class="brand-name">STUDY CENTER</div><div class="brand-sub">YOUR SPACE TO GROW</div></div></a>
 <div class="nav-label">WORKSPACE</div><nav class="nav" aria-label="Main navigation">
-<a href="index.html"><span class="nav-icon">⌂</span>Main</a><a class="" href="subjects.html"><span class="nav-icon">▦</span>Subjects</a><a class="active" href="todo.html"><span class="nav-icon">✓</span>To Do</a><a class="" href="calendar.html"><span class="nav-icon">▣</span>Calendar</a></nav>
-<div class="sidebar-bottom"><strong>One step at a time.</strong><span>Stay consistent, keep learning, and make every study session count.</span></div></aside>
-<main class="main"><header class="topbar"><div class="breadcrumb">Workspace <span style="padding:0 7px;color:#56617a">/</span><b>To Do</b></div><div class="date-pill" id="today-date">Today</div></header>
-<section class="hero"><div class="eyebrow">Stay on track</div><h1>To Do</h1><p>Assignments, revision sessions, and personal priorities in one place.</p></section>
-<div class="content-card"><div class="empty-state"><div class="empty-icon">✓</div><div><strong style="color:#e5eaff">Your task list is ready.</strong><br>This page is now separate from the dashboard. We can build its features here next.</div></div></div>
-<a class="back" href="index.html">← Back to dashboard</a></main></div>
-<script>document.getElementById('today-date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});</script></body></html>
+<a href="index.html"><span class="nav-icon">⌂</span>Main</a><a href="subjects.html"><span class="nav-icon">▦</span>Subjects</a><a class="active" href="todo.html"><span class="nav-icon">✓</span>To Do</a><a href="calendar.html"><span class="nav-icon">▣</span>Calendar</a></nav>
+<div class="sidebar-bottom"><strong>One step at a time.</strong><span>Stay consistent, keep learning, and make every study session count.</span></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="breadcrumb">Workspace <span style="padding:0 7px;color:#56617a">/</span><b>To Do</b></div><div class="date-pill" id="today-date">Today</div></header>
+<section class="hero"><div class="eyebrow">Stay on track</div><h1>Your week, under control.</h1><p>Plan your study sessions, assignments, and personal tasks. Pick any day, add what you need to do, and keep an eye on your priorities.</p></section>
+<section class="stats" aria-label="Weekly task overview">
+<div class="stat"><div class="stat-label">Tasks this week</div><div class="stat-value" id="total-stat">0</div><div class="stat-sub">Across the displayed week</div></div>
+<div class="stat"><div class="stat-label">Completed</div><div class="stat-value" id="done-stat">0</div><div class="stat-sub">One step at a time</div></div>
+<div class="stat"><div class="stat-label">Still to do</div><div class="stat-value" id="remaining-stat">0</div><div class="stat-sub">You've got this</div></div>
+</section>
+<section class="calendar-card">
+<div class="calendar-head"><div><div class="calendar-title">Weekly planner</div><div class="week-range" id="week-range">This week</div></div><div class="week-actions"><button class="btn" id="prev-week" aria-label="Previous week">←</button><button class="btn" id="today-btn">Today</button><button class="btn" id="next-week" aria-label="Next week">→</button></div></div>
+<div class="week-grid" id="week-grid"></div>
+</section>
+<section class="day-panel">
+<div class="panel-head"><div><div class="panel-title" id="selected-title">Today's tasks</div><div class="panel-sub" id="selected-sub">Your plan for the day</div></div><button class="btn primary" id="add-task">＋ Add task</button></div>
+<div class="task-list" id="task-list"></div>
+</section>
+<a class="back" href="index.html">← Back to dashboard</a>
+</main>
+</div>
+<div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+<div class="modal"><div class="modal-head"><h2 id="modal-title">Add a task</h2><button class="close" id="close-modal" aria-label="Close">×</button></div>
+<form id="task-form">
+<div class="form-grid">
+<div class="field full"><label for="task-title">WHAT DO YOU NEED TO DO? *</label><input id="task-title" name="title" maxlength="100" placeholder="e.g. Revise physics — electricity" required></div>
+<div class="field"><label for="task-date">DATE</label><input id="task-date" name="date" type="date" required></div>
+<div class="field"><label for="task-time">TIME (OPTIONAL)</label><input id="task-time" name="time" type="time"></div>
+<div class="field"><label for="task-category">SUBJECT / CATEGORY</label><select id="task-category" name="category"><option value="General">General</option><option>Math</option><option>Physics</option><option>Programming</option><option>Science</option><option>Arabic</option><option>French</option><option>English</option><option>German</option><option>History & Geography</option><option>Philosophy</option><option>Other</option></select></div>
+<div class="field"><label for="task-priority">IMPORTANCE</label><select id="task-priority" name="priority"><option value="low">Low</option><option value="medium" selected>Normal</option><option value="high">High</option><option value="urgent">Urgent</option></select></div>
+<div class="field full"><label for="task-notes">NOTES (OPTIONAL)</label><textarea id="task-notes" name="notes" maxlength="500" placeholder="Add details, chapters to revise, or anything you'll need..."></textarea></div>
+</div>
+<div class="form-actions"><button type="button" class="btn" id="cancel-modal">Cancel</button><button type="submit" class="btn primary">Save task</button></div>
+</form></div></div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const dateKey = date => [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+  const fromKey = key => { const [y,m,d]=key.split('-').map(Number); return new Date(y,m-1,d,12); };
+  const addDays = (date,n) => { const copy=new Date(date); copy.setDate(copy.getDate()+n); return copy; };
+  const mondayOf = date => { const d=new Date(date); d.setHours(12,0,0,0); d.setDate(d.getDate()-(d.getDay()+6)%7); return d; };
+  const pretty = (date,opts) => date.toLocaleDateString(undefined,opts);
+  const today = new Date(); today.setHours(12,0,0,0);
+  let weekStart = mondayOf(today);
+  let selectedDate = dateKey(today);
+  let tasks = [];
+  try { tasks = JSON.parse(localStorage.getItem('studyCenterTasks') || '[]'); if(!Array.isArray(tasks)) tasks=[]; } catch { tasks=[]; }
+  const save = () => localStorage.setItem('studyCenterTasks',JSON.stringify(tasks));
+  const weekDates = () => Array.from({length:7},(_,i)=>addDays(weekStart,i));
+  const weekTasks = () => { const keys=weekDates().map(dateKey); return tasks.filter(t=>keys.includes(t.date)); };
+  const priorityLabel = p => ({low:'Low',medium:'Normal',high:'High',urgent:'Urgent'}[p] || 'Normal');
+  function renderWeek(){
+    const dates=weekDates(), first=dates[0], last=dates[6];
+    $('week-range').textContent=pretty(first,{month:'short',day:'numeric'})+' – '+pretty(last,{month:'short',day:'numeric',year:'numeric'});
+    $('week-grid').innerHTML=dates.map(date=>{
+      const key=dateKey(date), list=tasks.filter(t=>t.date===key), done=list.filter(t=>t.done).length;
+      const classes=['day',key===selectedDate?'selected':'',key===dateKey(today)?'today':''].filter(Boolean).join(' ');
+      const dots=list.slice(0,5).map(t=>'<i class="dot '+(t.done?'done':t.priority==='urgent'||t.priority==='high'?'high':'')+'"></i>').join('');
+      return '<button class="'+classes+'" data-date="'+key+'"><div class="day-name">'+pretty(date,{weekday:'short'})+'</div><div class="day-number">'+date.getDate()+'</div><div class="day-count">'+(list.length?list.length+' task'+(list.length===1?'':'s')+' · '+done+' done':'No tasks')+'</div><div class="day-dots">'+dots+'</div></button>';
+    }).join('');
+    $('week-grid').querySelectorAll('[data-date]').forEach(btn=>btn.addEventListener('click',()=>{selectedDate=btn.dataset.date;render();}));
+  }
+  function renderStats(){
+    const list=weekTasks(), done=list.filter(t=>t.done).length;
+    $('total-stat').textContent=list.length;$('done-stat').textContent=done;$('remaining-stat').textContent=list.length-done;
+  }
+  function renderTasks(){
+    const date=fromKey(selectedDate), list=tasks.filter(t=>t.date===selectedDate).sort((a,b)=>(a.time||'99:99').localeCompare(b.time||'99:99'));
+    $('selected-title').textContent=pretty(date,{weekday:'long',month:'long',day:'numeric'});
+    $('selected-sub').textContent=selectedDate===dateKey(today)?'Today · Your plan for the day':pretty(date,{year:'numeric'})+' · '+list.length+' task'+(list.length===1?'':'s');
+    if(!list.length){$('task-list').innerHTML='<div class="empty"><strong>Nothing planned for this day yet.</strong>Add a task to make this day count.</div>';return;}
+    $('task-list').innerHTML=list.map(t=>'<article class="task '+(t.done?'completed':'')+'"><input class="task-check" type="checkbox" aria-label="Mark '+escapeHtml(t.title)+' as completed" data-toggle="'+t.id+'" '+(t.done?'checked':'')+'><div class="task-main"><div class="task-title">'+escapeHtml(t.title)+'</div><div class="task-meta"><span class="chip">'+escapeHtml(t.category||'General')+'</span><span class="priority '+t.priority+'">● '+priorityLabel(t.priority)+'</span>'+(t.time?'<span class="task-time">◷ '+t.time+'</span>':'')+'</div>'+(t.notes?'<div class="task-notes">'+escapeHtml(t.notes)+'</div>':'')+'</div><button class="delete-task" data-delete="'+t.id+'" aria-label="Delete task">×</button></article>').join('');
+    $('task-list').querySelectorAll('[data-toggle]').forEach(el=>el.addEventListener('change',()=>{const task=tasks.find(t=>t.id===el.dataset.toggle);if(task){task.done=el.checked;save();render();}}));
+    $('task-list').querySelectorAll('[data-delete]').forEach(el=>el.addEventListener('click',()=>{tasks=tasks.filter(t=>t.id!==el.dataset.delete);save();render();}));
+  }
+  function escapeHtml(value){return String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+  function render(){renderWeek();renderStats();renderTasks();}
+  const openModal=()=>{$('task-date').value=selectedDate;$('modal-backdrop').classList.add('open');$('task-title').focus();};
+  const closeModal=()=>{$('modal-backdrop').classList.remove('open');$('task-form').reset();};
+  $('add-task').addEventListener('click',openModal);
+  $('close-modal').addEventListener('click',closeModal);$('cancel-modal').addEventListener('click',closeModal);
+  $('modal-backdrop').addEventListener('click',e=>{if(e.target===$('modal-backdrop'))closeModal();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+  $('task-form').addEventListener('submit',e=>{
+    e.preventDefault();const data=new FormData(e.currentTarget),title=String(data.get('title')||'').trim(),date=String(data.get('date')||'');
+    if(!title||!date)return;
+    tasks.push({id:(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random()),title,date,time:String(data.get('time')||''),category:String(data.get('category')||'General'),priority:String(data.get('priority')||'medium'),notes:String(data.get('notes')||'').trim(),done:false,createdAt:Date.now()});
+    save();selectedDate=date;weekStart=mondayOf(fromKey(date));closeModal();render();
+  });
+  $('prev-week').addEventListener('click',()=>{weekStart=addDays(weekStart,-7);selectedDate=dateKey(weekStart);render();});
+  $('next-week').addEventListener('click',()=>{weekStart=addDays(weekStart,7);selectedDate=dateKey(weekStart);render();});
+  $('today-btn').addEventListener('click',()=>{weekStart=mondayOf(today);selectedDate=dateKey(today);render();});
+  $('today-date').textContent=pretty(today,{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+  render();
+})();
+</script>
+</body></html>
