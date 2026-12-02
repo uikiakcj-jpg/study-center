@@ -5,25 +5,122 @@
 <title>Calendar — Study Center</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-:root{color-scheme:dark;--bg:#0b1020;--panel:rgba(20,28,49,.82);--line:rgba(163,181,221,.12);--muted:#8e9bb7;--text:#edf2ff;--accent:#8b7cff;--teal:#55d6be}
+:root{color-scheme:dark;--bg:#0b1020;--panel:rgba(20,28,49,.86);--line:rgba(163,181,221,.13);--muted:#8e9bb7;--text:#edf2ff;--accent:#8b7cff;--teal:#55d6be;--orange:#ffbd78}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 80% -10%,rgba(105,91,230,.19),transparent 35%),radial-gradient(ellipse at 0% 55%,rgba(54,181,170,.08),transparent 32%),var(--bg);font-family:'DM Sans',sans-serif}
 a{color:inherit;text-decoration:none}.app{display:flex;min-height:100vh}.sidebar{width:248px;flex:0 0 248px;padding:30px 18px;border-right:1px solid var(--line);background:rgba(10,15,30,.72);display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
 .brand{display:flex;align-items:center;gap:12px;padding:0 12px 42px}.brand-mark{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#9b8cff,#5d65dc);font-weight:800;font-size:18px}.brand-name{font:800 16px 'Manrope';letter-spacing:-.4px}.brand-sub{color:var(--muted);font-size:10px;letter-spacing:1.7px;margin-top:2px}
 .nav-label{color:#687591;font-size:10px;font-weight:700;letter-spacing:1.8px;padding:0 13px 13px}.nav{display:grid;gap:7px}.nav a{display:flex;align-items:center;gap:13px;padding:12px 14px;border-radius:12px;color:#9ba8c3;font-size:13px;font-weight:600}.nav a:hover,.nav a.active{color:white;background:linear-gradient(100deg,rgba(139,124,255,.2),rgba(139,124,255,.06))}.nav a.active{box-shadow:inset 2px 0 var(--accent)}.nav-icon{width:19px;text-align:center;font-size:16px}
 .sidebar-bottom{margin-top:auto;padding:17px 14px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}.sidebar-bottom strong{display:block;font:700 12px 'Manrope';margin-bottom:5px}.sidebar-bottom span{color:var(--muted);font-size:11px;line-height:1.6}
-.main{width:min(1240px,100%);margin:0 auto;padding:30px 42px 70px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:38px}.breadcrumb{color:var(--muted);font-size:12px}.breadcrumb b{color:#dce4fa;font-weight:600}.date-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:30px;padding:9px 14px;color:#b4bfd5;font-size:11px}
-.hero{position:relative;overflow:hidden;border:1px solid rgba(166,154,255,.2);border-radius:25px;padding:37px 40px;min-height:210px;margin-bottom:25px;background:linear-gradient(112deg,rgba(91,81,177,.32),rgba(24,36,65,.88) 57%,rgba(29,87,91,.26))}
-.eyebrow{color:#b9b0ff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase}h1{font:800 clamp(27px,4vw,39px)/1.18 'Manrope';letter-spacing:-1.5px;margin:13px 0 10px}.hero p{color:#b3bfd8;font-size:13px;line-height:1.7;margin:0;max-width:520px}
-.content-card{border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:25px;min-height:150px;box-shadow:0 12px 35px rgba(0,0,0,.08)}.empty-state{display:flex;align-items:center;gap:15px;color:var(--muted);font-size:12px;line-height:1.7}.empty-icon{width:44px;height:44px;flex:0 0 44px;border-radius:14px;display:grid;place-items:center;background:rgba(85,214,190,.09);color:var(--teal);font-size:18px}.back{display:inline-flex;margin-top:24px;color:#b9b0ff;font-size:12px;font-weight:600}.back:hover{color:white}
-@media(max-width:650px){.app{display:block}.sidebar{position:sticky;z-index:10;top:0;width:100%;height:auto;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}.brand{padding:0 4px 12px}.nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:5px;overflow-x:auto}.nav a{white-space:nowrap;padding:9px 11px;font-size:11px;gap:7px}.nav-icon{font-size:13px;width:auto}.main{padding:22px 16px 45px}.hero{padding:28px 23px}.date-pill{display:none}}
-</style></head>
-<body><div class="app"><aside class="sidebar">
+.main{width:min(1500px,100%);margin:0 auto;padding:30px 38px 70px}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}.breadcrumb{color:var(--muted);font-size:12px}.breadcrumb b{color:#dce4fa;font-weight:600}.date-pill{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:30px;padding:9px 14px;color:#b4bfd5;font-size:11px}
+.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px}.eyebrow{color:#b9b0ff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase}h1{font:800 clamp(27px,4vw,36px)/1.18 'Manrope';letter-spacing:-1.2px;margin:9px 0 7px}.hero p{color:#aebbd4;font-size:13px;line-height:1.6;margin:0;max-width:560px}
+.btn{border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.045);color:#dce4fa;padding:10px 13px;font:600 11px 'DM Sans';cursor:pointer;transition:.2s;white-space:nowrap}.btn:hover{border-color:rgba(139,124,255,.5);background:rgba(139,124,255,.12)}.btn.primary{background:linear-gradient(135deg,#8878f4,#665bd1);border:0;color:white;padding:11px 16px}.btn.primary:hover{filter:brightness(1.1)}
+.calendar-card,.notes-card{border:1px solid var(--line);border-radius:20px;background:var(--panel);box-shadow:0 12px 35px rgba(0,0,0,.08)}.calendar-card{padding:20px 20px 16px}.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}.month-title{font:700 18px 'Manrope';letter-spacing:-.4px}.week-range{font-size:11px;color:var(--muted);margin-top:4px}.week-actions{display:flex;gap:7px;align-items:center}.week-actions .btn{padding:9px 11px}
+.week-strip{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));border-bottom:1px solid var(--line)}.week-day{padding:11px 5px;text-align:center;border-left:1px solid rgba(163,181,221,.07)}.week-day .name{font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px}.week-day .num{display:grid;place-items:center;width:31px;height:31px;margin:7px auto 0;border-radius:50%;font:700 15px 'Manrope'}.week-day.today .num{background:var(--accent);color:white}.week-day.selected .name{color:#c6beff}
+.all-day-row{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));border-bottom:1px solid var(--line);min-height:43px}.all-day-label{font-size:9px;color:#71809e;display:flex;align-items:center;justify-content:center;text-transform:uppercase;letter-spacing:.5px}.all-day-cell{border-left:1px solid rgba(163,181,221,.07);padding:4px;min-width:0}.all-day-event{display:block;width:100%;border:0;border-radius:6px;padding:5px 6px;text-align:left;color:#fff;font:600 9px 'DM Sans';overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer;margin-bottom:3px;background:rgba(139,124,255,.35)}
+.time-scroll{overflow:auto;max-height:650px;scrollbar-color:#35415d transparent}.time-grid{display:grid;grid-template-columns:58px repeat(7,minmax(0,1fr));min-width:720px}.time-label{height:64px;position:relative;color:#71809e;font-size:9px;text-align:center;padding-top:5px}.time-label span{position:relative;top:-7px}.time-cell{height:64px;border-left:1px solid rgba(163,181,221,.08);border-top:1px solid rgba(163,181,221,.08);position:relative;cursor:pointer;min-width:0}.time-cell:hover{background:rgba(139,124,255,.045)}.event{position:absolute;left:3px;right:3px;z-index:2;border-radius:8px;padding:6px 7px;overflow:hidden;color:#f7f5ff;background:rgba(139,124,255,.25);border-left:3px solid #9b8cff;box-shadow:0 3px 10px rgba(0,0,0,.12);cursor:pointer}.event.teal{background:rgba(55,174,153,.2);border-left-color:#55d6be}.event.orange{background:rgba(211,139,74,.2);border-left-color:#ffbd78}.event.blue{background:rgba(81,145,220,.22);border-left-color:#72b5ff}.event.pink{background:rgba(205,105,157,.2);border-left-color:#ed8dbb}.event-title{font-size:10px;font-weight:700;line-height:1.3;white-space:normal;overflow-wrap:anywhere}.event-time{font-size:9px;color:#d0d7eb;margin-top:3px}.event-delete{position:absolute;right:4px;top:2px;border:0;background:rgba(0,0,0,.18);color:white;border-radius:4px;cursor:pointer;font-size:12px;line-height:16px;padding:0 4px;opacity:0}.event:hover .event-delete{opacity:1}
+.below-grid{display:grid;grid-template-columns:1fr 330px;gap:16px;margin-top:17px}.notes-card{padding:19px}.notes-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.notes-title{font:700 15px 'Manrope'}.notes-date{font-size:10px;color:var(--muted);margin-top:3px}.notes-card textarea{width:100%;min-height:112px;resize:vertical;border:1px solid var(--line);border-radius:11px;background:rgba(8,14,27,.55);color:var(--text);padding:12px;font:12px/1.6 'DM Sans';outline:none}.notes-card textarea:focus{border-color:var(--accent)}.note-hint{font-size:9px;color:#71809e;margin-top:7px}.day-summary{border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:19px}.summary-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1.2px}.summary-number{font:800 29px 'Manrope';margin:7px 0 3px}.summary-copy{font-size:11px;color:#9ba8c3;line-height:1.6}.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.legend span{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:9px}.legend i{width:7px;height:7px;border-radius:2px;background:#9b8cff}.legend .l2{background:#55d6be}.legend .l3{background:#ffbd78}
+.modal-backdrop{position:fixed;inset:0;z-index:30;background:rgba(3,6,15,.76);backdrop-filter:blur(7px);display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{width:min(520px,100%);max-height:90vh;overflow:auto;border:1px solid rgba(163,181,221,.2);border-radius:22px;background:#121a2e;padding:24px;box-shadow:0 25px 90px rgba(0,0,0,.45)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modal-head h2{font:700 19px 'Manrope';margin:0}.close{border:0;background:transparent;color:var(--muted);font-size:23px;cursor:pointer}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:10px;color:#aebbd4;font-weight:700;letter-spacing:.5px}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:#0d1425;color:var(--text);padding:11px 12px;font:12px 'DM Sans';outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}.field textarea{resize:vertical;min-height:75px}.form-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:19px}.back{display:inline-flex;margin-top:22px;color:#b9b0ff;font-size:12px;font-weight:600}
+@media(max-width:1050px){.main{padding:26px 22px 55px}.below-grid{grid-template-columns:1fr}.day-summary{display:none}}
+@media(max-width:650px){.app{display:block}.sidebar{position:sticky;z-index:10;top:0;width:100%;height:auto;padding:12px 14px;border-right:0;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}.brand{padding:0 4px 12px}.nav-label,.sidebar-bottom{display:none}.nav{display:flex;gap:5px;overflow-x:auto}.nav a{white-space:nowrap;padding:9px 11px;font-size:11px;gap:7px}.nav-icon{font-size:13px;width:auto}.main{padding:22px 13px 42px}.date-pill{display:none}.hero{align-items:flex-start;flex-direction:column;gap:14px}.calendar-card{padding:13px 9px}.calendar-head{align-items:flex-start}.month-title{font-size:15px}.week-actions{gap:4px}.week-actions .btn{padding:8px}.week-strip,.all-day-row{grid-template-columns:39px repeat(7,minmax(0,1fr))}.week-day{padding:9px 1px}.week-day .name{font-size:8px;letter-spacing:0}.week-day .num{width:27px;height:27px;font-size:13px}.all-day-label{font-size:7px}.all-day-cell{padding:2px}.all-day-event{font-size:7px;padding:4px 2px}.time-grid{grid-template-columns:39px repeat(7,minmax(0,1fr));min-width:610px}.time-label{font-size:8px}.below-grid{margin-top:12px}.notes-card{padding:15px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
 <a class="brand" href="index.html"><div class="brand-mark">S</div><div><div class="brand-name">STUDY CENTER</div><div class="brand-sub">YOUR SPACE TO GROW</div></div></a>
 <div class="nav-label">WORKSPACE</div><nav class="nav" aria-label="Main navigation">
-<a href="index.html"><span class="nav-icon">⌂</span>Main</a><a class="" href="subjects.html"><span class="nav-icon">▦</span>Subjects</a><a class="" href="todo.html"><span class="nav-icon">✓</span>To Do</a><a class="active" href="calendar.html"><span class="nav-icon">▣</span>Calendar</a></nav>
-<div class="sidebar-bottom"><strong>One step at a time.</strong><span>Stay consistent, keep learning, and make every study session count.</span></div></aside>
-<main class="main"><header class="topbar"><div class="breadcrumb">Workspace <span style="padding:0 7px;color:#56617a">/</span><b>Calendar</b></div><div class="date-pill" id="today-date">Today</div></header>
-<section class="hero"><div class="eyebrow">Plan ahead</div><h1>Calendar</h1><p>Keep track of exams, deadlines, study sessions, and important dates.</p></section>
-<div class="content-card"><div class="empty-state"><div class="empty-icon">▣</div><div><strong style="color:#e5eaff">Your calendar workspace is ready.</strong><br>This page is now separate from the dashboard. We can build its features here next.</div></div></div>
-<a class="back" href="index.html">← Back to dashboard</a></main></div>
-<script>document.getElementById('today-date').textContent=new Date().toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});</script></body></html>
+<a href="index.html"><span class="nav-icon">⌂</span>Main</a><a href="subjects.html"><span class="nav-icon">▦</span>Subjects</a><a href="todo.html"><span class="nav-icon">✓</span>To Do</a><a class="active" href="calendar.html"><span class="nav-icon">▣</span>Calendar</a></nav>
+<div class="sidebar-bottom"><strong>One step at a time.</strong><span>Stay consistent, keep learning, and make every study session count.</span></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="breadcrumb">Workspace <span style="padding:0 7px;color:#56617a">/</span><b>Calendar</b></div><div class="date-pill" id="today-date">Today</div></header>
+<section class="hero"><div><div class="eyebrow">Your time, organised</div><h1>Weekly calendar</h1><p>See your whole week at a glance. Add events to a time slot, or leave a note on any day for the things you need to remember.</p></div><button class="btn primary" id="add-event">＋ Add event</button></section>
+<section class="calendar-card">
+<div class="calendar-head"><div><div class="month-title" id="month-title">This week</div><div class="week-range" id="week-range"></div></div><div class="week-actions"><button class="btn" id="prev-week" aria-label="Previous week">←</button><button class="btn" id="today-btn">Today</button><button class="btn" id="next-week" aria-label="Next week">→</button></div></div>
+<div class="week-strip" id="week-strip"></div><div class="all-day-row" id="all-day-row"></div><div class="time-scroll" id="time-scroll"><div class="time-grid" id="time-grid"></div></div>
+<div class="legend"><span><i></i>General</span><span><i class="l2"></i>Study</span><span><i class="l3"></i>Personal</span></div>
+</section>
+<section class="below-grid">
+<div class="notes-card"><div class="notes-head"><div><div class="notes-title">Daily note</div><div class="notes-date" id="notes-date">Notes for selected day</div></div><button class="btn" id="save-note">Save note</button></div><textarea id="day-note" maxlength="1500" placeholder="Add reminders, a to-do list, or anything you want to remember for this day..."></textarea><div class="note-hint" id="note-hint">Notes are saved in this browser and stay attached to this date.</div></div>
+<aside class="day-summary"><div class="summary-label">Selected day</div><div class="summary-number" id="summary-events">0</div><div class="summary-copy" id="summary-copy">Events planned for this day.</div></aside>
+</section>
+<a class="back" href="index.html">← Back to dashboard</a>
+</main></div>
+<div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal">
+<div class="modal-head"><h2 id="modal-title">Add an event</h2><button class="close" id="close-modal" aria-label="Close">×</button></div>
+<form id="event-form"><div class="form-grid">
+<div class="field full"><label for="event-title">EVENT TITLE *</label><input id="event-title" maxlength="100" placeholder="e.g. German lesson" required></div>
+<div class="field"><label for="event-date">DATE</label><input id="event-date" type="date" required></div>
+<div class="field"><label for="event-category">CATEGORY</label><select id="event-category"><option value="general">General</option><option value="teal">Study</option><option value="orange">Personal</option><option value="blue">School</option><option value="pink">Other</option></select></div>
+<div class="field"><label for="event-start">START TIME</label><input id="event-start" type="time" value="09:00" required></div>
+<div class="field"><label for="event-end">END TIME</label><input id="event-end" type="time" value="10:00" required></div>
+<div class="field full"><label for="event-description">DESCRIPTION / DETAILS (OPTIONAL)</label><textarea id="event-description" maxlength="500" placeholder="Add a location, chapter, or extra details..."></textarea></div>
+</div><div class="form-actions"><button type="button" class="btn" id="cancel-modal">Cancel</button><button type="submit" class="btn primary">Save event</button></div></form>
+</div></div>
+<script>
+(() => {
+ const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+ const key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+ const fromKey=k=>{const [y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d,12)};
+ const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+ const monday=d=>{const x=new Date(d);x.setHours(12,0,0,0);x.setDate(x.getDate()-(x.getDay()+6)%7);return x};
+ const pretty=(d,o)=>d.toLocaleDateString(undefined,o);
+ const today=new Date();today.setHours(12,0,0,0);
+ let weekStart=monday(today),selected=key(today),events=[],notes={};
+ try{events=JSON.parse(localStorage.getItem('studyCenterCalendarEvents')||'[]');if(!Array.isArray(events))events=[]}catch{events=[]}
+ try{notes=JSON.parse(localStorage.getItem('studyCenterCalendarNotes')||'{}');if(!notes||typeof notes!=='object'||Array.isArray(notes))notes={}}catch{notes={}}
+ const saveEvents=()=>localStorage.setItem('studyCenterCalendarEvents',JSON.stringify(events));
+ const saveNotes=()=>localStorage.setItem('studyCenterCalendarNotes',JSON.stringify(notes));
+ const week=()=>Array.from({length:7},(_,i)=>addDays(weekStart,i));
+ const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const mins=t=>{const [h,m]=t.split(':').map(Number);return h*60+m};
+ function render(){
+  const days=week(),first=days[0],last=days[6];
+  $('month-title').textContent=first.getMonth()===last.getMonth()?pretty(first,{month:'long',year:'numeric'}):pretty(first,{month:'short'})+' – '+pretty(last,{month:'long',year:'numeric'});
+  $('week-range').textContent=pretty(first,{month:'short',day:'numeric'})+' – '+pretty(last,{month:'short',day:'numeric',year:'numeric'});
+  $('week-strip').innerHTML='<div></div>'+days.map(d=>{const k=key(d);return '<div class="week-day '+(k===key(today)?'today ':'')+(k===selected?'selected':'')+'"><div class="name">'+pretty(d,{weekday:'short'})+'</div><div class="num">'+d.getDate()+'</div></div>'}).join('');
+  $('all-day-row').innerHTML='<div class="all-day-label">All day</div>'+days.map(d=>'<div class="all-day-cell"></div>').join('');
+  const grid=$('time-grid');let html='';
+  for(let h=7;h<=21;h++){html+='<div class="time-label"><span>'+(h===12?'12 PM':h<12?h+' AM':(h-12)+' PM')+'</span></div>';days.forEach((d,i)=>html+='<div class="time-cell" data-date="'+key(d)+'" data-hour="'+h+'"></div>')}
+  grid.innerHTML=html;
+  days.forEach((d,i)=>{
+   const k=key(d),list=events.filter(e=>e.date===k);
+   list.filter(e=>e.allDay).forEach(e=>{const cell=$('all-day-row').children[i+1];const b=document.createElement('button');b.className='all-day-event';b.textContent=e.title;b.title='Click to delete';b.addEventListener('click',()=>deleteEvent(e.id));cell.appendChild(b)});
+   list.filter(e=>!e.allDay).forEach(e=>{
+    const start=mins(e.start),end=mins(e.end),visibleStart=Math.max(start,420),visibleEnd=Math.min(end,1320);
+    if(visibleEnd<=visibleStart)return;
+    const cell=grid.querySelector('.time-cell[data-date="'+k+'"][data-hour="'+Math.floor(visibleStart/60)+'"]');if(!cell)return;
+    const block=document.createElement('div');block.className='event '+(e.category||'');block.style.top=((visibleStart%60)/60*64)+'px';block.style.height=Math.max(25,(visibleEnd-visibleStart)/60*64-3)+'px';block.innerHTML='<div class="event-title">'+escape(e.title)+'</div><div class="event-time">'+e.start+' – '+e.end+'</div><button class="event-delete" aria-label="Delete event">×</button>';
+    block.querySelector('.event-delete').addEventListener('click',ev=>{ev.stopPropagation();deleteEvent(e.id)});block.addEventListener('click',()=>{selected=k;render();openModal(e)});cell.appendChild(block);
+   });
+  });
+  grid.querySelectorAll('.time-cell').forEach(cell=>cell.addEventListener('click',()=>{selected=cell.dataset.date;const h=Number(cell.dataset.hour);openModal(null,pad(h)+':00')}));
+  const dayEvents=events.filter(e=>e.date===selected);$('summary-events').textContent=dayEvents.length;$('summary-copy').textContent=dayEvents.length===1?'1 event planned for this day.':dayEvents.length+' events planned for this day.';
+  $('notes-date').textContent='Notes for '+pretty(fromKey(selected),{weekday:'long',month:'long',day:'numeric',year:'numeric'});
+  $('day-note').value=notes[selected]||'';
+ }
+ function deleteEvent(id){events=events.filter(e=>e.id!==id);saveEvents();render()}
+ const backdrop=$('modal-backdrop');
+ function openModal(event=null,time='09:00'){
+  $('event-form').reset();$('modal-title').textContent=event?'Event details':'Add an event';$('event-date').value=event?event.date:selected;$('event-title').value=event?event.title:'';$('event-start').value=event?event.start:time;$('event-end').value=event?event.end:(pad((Number(time.slice(0,2))+1)%24)+':00');$('event-category').value=event?event.category:'general';$('event-description').value=event?event.description||'':'';
+  backdrop.classList.add('open');$('event-title').focus();
+ }
+ function closeModal(){backdrop.classList.remove('open');$('event-form').reset()}
+ $('add-event').addEventListener('click',()=>openModal());$('close-modal').addEventListener('click',closeModal);$('cancel-modal').addEventListener('click',closeModal);
+ backdrop.addEventListener('click',e=>{if(e.target===backdrop)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+ $('event-form').addEventListener('submit',e=>{
+  e.preventDefault();const title=$('event-title').value.trim(),date=$('event-date').value,start=$('event-start').value,end=$('event-end').value;
+  if(!title||!date||!start||!end||mins(end)<=mins(start)){alert('Please enter a valid title, date, and end time after the start time.');return}
+  events.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random(),title,date,start,end,category:$('event-category').value,description:$('event-description').value.trim()});
+  saveEvents();selected=date;weekStart=monday(fromKey(date));closeModal();render();
+ });
+ $('save-note').addEventListener('click',()=>{const value=$('day-note').value.trim();if(value)notes[selected]=value;else delete notes[selected];saveNotes();$('note-hint').textContent='Saved for '+pretty(fromKey(selected),{month:'short',day:'numeric'})+'.';});
+ $('day-note').addEventListener('input',()=>{$('note-hint').textContent='Unsaved changes — select Save note when you are done.'});
+ $('prev-week').addEventListener('click',()=>{weekStart=addDays(weekStart,-7);selected=key(weekStart);render()});
+ $('next-week').addEventListener('click',()=>{weekStart=addDays(weekStart,7);selected=key(weekStart);render()});
+ $('today-btn').addEventListener('click',()=>{weekStart=monday(today);selected=key(today);render()});
+ $('today-date').textContent=pretty(today,{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+ render();
+})();
+</script>
+</body></html>
