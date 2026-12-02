@@ -201,6 +201,66 @@ input:focus,select:focus,textarea:focus{border-color:rgba(160,145,255,.65)!impor
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
+
+/* NEXUS-inspired palette only — colors; no layout or behavior changes */
+:root{
+ --bg:#0b0a0f!important;
+ --panel:#15141b!important;
+ --panel-2:#1b1923!important;
+ --line:rgba(190,181,211,.13)!important;
+ --muted:#9692a3!important;
+ --text:#f4f1fa!important;
+ --accent:#9b72f5!important;
+ --accent-2:#7650d8!important;
+ --teal:#65cda8!important;
+ --surface:rgba(21,20,27,.94)!important;
+ --shadow:0 18px 50px rgba(0,0,0,.28)!important;
+}
+body{background-color:#0b0a0f!important;color:#f4f1fa!important;
+ background-image:radial-gradient(ellipse 850px 520px at 80% -12%,rgba(125,82,210,.10),transparent 68%),radial-gradient(ellipse 650px 500px at -8% 48%,rgba(112,83,158,.045),transparent 68%),radial-gradient(ellipse 700px 500px at 100% 100%,rgba(92,67,145,.045),transparent 65%),linear-gradient(180deg,#0b0a0f,#0d0c12)!important}
+.sidebar{background:rgba(13,12,17,.98)!important;border-color:#25222d!important}
+.brand-mark{background:linear-gradient(140deg,#a987ff,#8058df 58%,#6844c7)!important}
+.nav a{color:#a9a5b3!important}
+.nav a:hover{background:rgba(255,255,255,.035)!important;border-color:#302b3a!important}
+.nav a.active{color:#d6c5ff!important;border-color:rgba(155,114,245,.22)!important;background:linear-gradient(100deg,rgba(143,99,226,.22),rgba(143,99,226,.07))!important;box-shadow:inset 3px 0 #9b72f5,0 6px 22px rgba(0,0,0,.12)!important}
+.nav-icon,.back,.hero-link,.panel-link,.arrow{color:#aa87ff!important}
+.sidebar-bottom{background:linear-gradient(145deg,rgba(143,99,226,.10),rgba(255,255,255,.018))!important;border-color:rgba(155,114,245,.18)!important}
+.sidebar-bottom strong,.brand-name{color:#f4f1fa!important}
+.brand-sub,.nav-label,.breadcrumb,.week-range,.subject-count,.stat-sub,.hero p,.panel-sub,.empty,.muted{color:#9692a3!important}
+.date-pill{color:#c5c0ce!important;background:#15141b!important;border-color:#302c38!important}
+.hero{border-color:rgba(155,114,245,.20)!important;background:linear-gradient(115deg,rgba(86,59,137,.28),rgba(21,20,27,.96) 56%,rgba(58,48,78,.20))!important;box-shadow:0 24px 70px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.045)!important}
+.eyebrow,.kicker{color:#b69aff!important}
+.panel,.content-card,.calendar-card,.notes-card,.day-panel,.detail,.stat,.quick-card,.day-summary,.section,.subject-card{
+ border-color:#2a2732!important;
+ background:linear-gradient(145deg,#17161d,#131218)!important;
+ box-shadow:0 16px 42px rgba(0,0,0,.20),inset 0 1px rgba(255,255,255,.018)!important
+}
+.subject-card:hover{border-color:rgba(155,114,245,.42)!important;background:linear-gradient(145deg,#211c2b,#17151e)!important}
+.subject-icon,.stat-icon,.quick-icon{background:rgba(143,99,226,.15)!important;border-color:rgba(155,114,245,.20)!important;color:#c3aaff!important}
+.section-head,.panel-head,.calendar-head,.notes-head{background:rgba(255,255,255,.018)!important;border-color:#2a2732!important}
+.chapter{background:#111016!important;border-color:#2b2733!important}
+.chapter-number{background:rgba(155,114,245,.16)!important;color:#c7afff!important}
+.btn{background:#1b1922!important;border-color:#35303f!important;color:#e7e2ee!important}
+.btn:hover{border-color:rgba(155,114,245,.55)!important;background:rgba(143,99,226,.12)!important}
+.btn.primary{background:linear-gradient(135deg,#9b72f5,#754bd0)!important;border-color:rgba(193,166,255,.25)!important;color:#fff!important;box-shadow:0 8px 24px rgba(111,76,190,.22)!important}
+.tab.active,.week-day.selected{background:rgba(143,99,226,.17)!important;color:#c9b4ff!important}
+input,select,textarea{background:#100f15!important;border-color:#332e3b!important;color:#f4f1fa!important}
+input::placeholder,textarea::placeholder{color:#777282!important}
+input:focus,select:focus,textarea:focus{border-color:#9b72f5!important;box-shadow:0 0 0 3px rgba(155,114,245,.10)!important}
+.empty{background:rgba(255,255,255,.012)!important;border-color:#302b37!important}
+.modal{background:linear-gradient(145deg,#1b1922,#121117)!important;border-color:#393244!important}
+.modal-backdrop{background:rgba(3,2,7,.82)!important}
+.week-day{color:#b8b2c2!important}
+.week-day.today .num{box-shadow:0 0 0 2px rgba(155,114,245,.65)!important}
+.time-cell{border-color:rgba(190,181,211,.09)!important}
+.time-cell:hover{background:rgba(143,99,226,.07)!important}
+.event{background:rgba(143,99,226,.19)!important;border-color:rgba(155,114,245,.30)!important;color:#e4d9ff!important}
+.chip,.priority{background:rgba(143,99,226,.15)!important;color:#cdb9ff!important;border-color:rgba(155,114,245,.20)!important}
+.task,.agenda-item,.file-item{border-color:#292630!important}
+.task-title,.agenda-name,.file-name,.subject-name,.panel-title,.month-title,.notes-title{color:#f2eff7!important}
+.progress-track{background:#292631!important}
+.progress-fill{background:linear-gradient(90deg,#9b72f5,#b08cff)!important}
+
 </style></head><body><div class="app"><aside class="sidebar"><a class="brand" href="index.html"><div class="brand-mark">S</div><div><div class="brand-name">STUDY CENTER</div><div class="brand-sub">YOUR SPACE TO GROW</div></div></a><div class="nav-label">WORKSPACE</div><nav class="nav"><a class="active" href="index.html"><span class="nav-icon">⌂</span>Main</a><a href="subjects.html"><span class="nav-icon">▦</span>Subjects</a><a href="todo.html"><span class="nav-icon">✓</span>To Do</a><a href="calendar.html"><span class="nav-icon">▣</span>Calendar</a></nav><div class="sidebar-note"><strong>Small steps. Big progress.</strong><span>Your study space, organised around what matters today.</span></div></aside>
 <main class="main"><header class="topbar"><div class="crumb">Workspace <span style="padding:0 7px;color:#56617a">/</span><b>Main</b></div><div class="top-right"><div class="date-pill" id="today-date"></div><div class="avatar">SC</div></div></header>
 <section class="hero"><div class="eyebrow">Your personal learning space</div><h1 id="greeting">Make today count.</h1><p>A clear view of your tasks, schedule and subjects — so you can spend less time organising and more time learning.</p><div class="hero-bottom"><a class="hero-link" href="todo.html">＋ Plan your day <span>↗</span></a><span class="hero-hint" id="hero-hint">One focused session at a time.</span></div></section>
