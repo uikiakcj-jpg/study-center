@@ -121,16 +121,16 @@
 <body>
   <div class="app">
     <aside class="sidebar">
-      <a class="brand" href="#main" aria-label="Study Center home">
+      <a class="brand" href="index.html" aria-label="Study Center home">
         <div class="brand-mark">S</div>
         <div><div class="brand-name">STUDY CENTER</div><div class="brand-sub">YOUR SPACE TO GROW</div></div>
       </a>
       <div class="nav-label">WORKSPACE</div>
       <nav class="nav" aria-label="Main navigation">
-        <a class="active" href="#main"><span class="nav-icon">⌂</span> Main</a>
-        <a href="#subjects"><span class="nav-icon">▦</span> Subjects</a>
-        <a href="#todo"><span class="nav-icon">✓</span> To Do</a>
-        <a href="#calendar"><span class="nav-icon">▣</span> Calendar</a>
+        <a class="active" href="index.html"><span class="nav-icon">⌂</span> Main</a>
+        <a href="subjects.html"><span class="nav-icon">▦</span> Subjects</a>
+        <a href="todo.html"><span class="nav-icon">✓</span> To Do</a>
+        <a href="calendar.html"><span class="nav-icon">▣</span> Calendar</a>
       </nav>
       <div class="sidebar-bottom">
         <strong>One step at a time.</strong>
@@ -157,34 +157,19 @@
           <div class="section-note">Choose a section to get started</div>
         </div>
         <div class="quick-grid">
-          <a class="quick-card" href="#subjects">
+          <a class="quick-card" href="subjects.html">
             <div class="quick-top"><div class="quick-icon">▦</div><span class="arrow">↗</span></div>
             <h3>Subjects</h3><p>Keep all your courses and learning materials organised.</p>
           </a>
-          <a class="quick-card" href="#todo">
+          <a class="quick-card" href="todo.html">
             <div class="quick-top"><div class="quick-icon" style="background:rgba(85,214,190,.11);color:#55d6be">✓</div><span class="arrow">↗</span></div>
             <h3>To Do</h3><p>See what needs to be done and stay focused on your priorities.</p>
           </a>
-          <a class="quick-card" href="#calendar">
+          <a class="quick-card" href="calendar.html">
             <div class="quick-top"><div class="quick-icon" style="background:rgba(255,185,112,.11);color:#ffbd78">▣</div><span class="arrow">↗</span></div>
             <h3>Calendar</h3><p>Plan your days, track important dates, and prepare ahead.</p>
           </a>
         </div>
-      </section>
-
-      <section id="subjects">
-        <div class="section-head"><div><div class="section-kicker">Learning hub</div><h2>Subjects</h2></div><div class="section-note">Your courses, all together</div></div>
-        <div class="content-card"><div class="empty-state"><div class="empty-icon">▦</div><div><strong style="color:#e5eaff">Your subjects will live here.</strong><br>This space is ready for your courses, notes, resources, and progress.</div></div></div>
-      </section>
-
-      <section id="todo">
-        <div class="section-head"><div><div class="section-kicker">Stay on track</div><h2>To Do</h2></div><div class="section-note">Your tasks and priorities</div></div>
-        <div class="content-card"><div class="empty-state"><div class="empty-icon" style="background:rgba(139,124,255,.12);color:#b9b0ff">✓</div><div><strong style="color:#e5eaff">Your task list starts here.</strong><br>Assignments, revision sessions, and personal goals will be easy to manage from this section.</div></div></div>
-      </section>
-
-      <section id="calendar">
-        <div class="section-head"><div><div class="section-kicker">Plan ahead</div><h2>Calendar</h2></div><div class="section-note">Your schedule at a glance</div></div>
-        <div class="content-card"><div class="empty-state"><div class="empty-icon" style="background:rgba(255,185,112,.1);color:#ffbd78">▣</div><div><strong style="color:#e5eaff">Your calendar will go here.</strong><br>Upcoming exams, deadlines, study sessions, and important dates will have a home here.</div></div></div>
       </section>
 
       <div class="bottom-grid" style="margin-top:22px">
@@ -196,21 +181,6 @@
   <script>
     const date = new Date();
     document.getElementById('today-date').textContent = date.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
-    const links = [...document.querySelectorAll('.nav a')];
-    const pageName = document.getElementById('current-page');
-    const sections = [...document.querySelectorAll('main section[id]')];
-    const observer = new IntersectionObserver(entries => {
-      const visible = entries.filter(entry => entry.isIntersecting).sort((a,b) => b.intersectionRatio-a.intersectionRatio)[0];
-      if (!visible) return;
-      const id = visible.target.id;
-      links.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + id));
-      pageName.textContent = id === 'todo' ? 'To Do' : id.charAt(0).toUpperCase() + id.slice(1);
-    }, { rootMargin: '-20% 0px -65% 0px', threshold: [0, .2, .5] });
-    sections.forEach(section => observer.observe(section));
-    links.forEach(link => link.addEventListener('click', () => {
-      links.forEach(item => item.classList.remove('active'));
-      link.classList.add('active');
-    }));
   </script>
 </body>
 </html>
